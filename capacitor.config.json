@@ -1,0 +1,9 @@
+{
+  "appId": "com.cravebox.cloudkitchen",
+  "appName": "Crave Box",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
